@@ -9,10 +9,14 @@ standard fluorescent dyes.   For each trajectory, the diffusion coefficient (D) 
 
 ## Installation
 
-The application is distributed as a self-installing Windows MSI binary for non-programmers.  
-Go to: [Latest Release](https://github.com/QBI-Software/MSDAnalysis/releases)
+The application is distributed as a self-installing binary for non-programmers.  
+Download from: [Latest Release](https://github.com/QBI-Software/MSDAnalysis/releases)
 
 It is also available for programmers by cloning the repository directly if modification is required.
+
+## User Guide
+
+A User guide is available here.
 
 ## Application design
 
