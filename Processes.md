@@ -1,4 +1,4 @@
-# Processes
+# Processing scripts
 
 The application incorporates the following four processing scripts which are used to analyse single particle trajectory data. In this case, the data has been produced by MetaMorph software, a super-resolution acquisition software released by Molecular Devices. These scripts are designed to be run independently of each other and could be hooked up to a pipeline processing system if required.
 
