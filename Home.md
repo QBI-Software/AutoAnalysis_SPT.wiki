@@ -1,4 +1,4 @@
-# Welcome to the MSD Analysis application!
+# Welcome to the MSD Automated Analysis application!
 
 This application has been developed for the Meunier Group to automate routine analysis of MSD data.  Requirements have been provided by Ravi Kasula.
 
