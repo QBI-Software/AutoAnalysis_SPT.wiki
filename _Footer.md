@@ -1,1 +1,1 @@
-Copyright(2017) QBI Software, The University of Queensland
+Copyright (2017) QBI Software, The University of Queensland
