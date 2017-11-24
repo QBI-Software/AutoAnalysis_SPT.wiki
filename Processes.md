@@ -42,3 +42,5 @@ For example, if data has Prefix=M18eos, group1=stim, group2=nostim, the output f
 MSD data is compiled from all cells into a single CSV file ("Avg MSD Filename" field in the configuration).  Similarly to compile histograms, descriptive statistics are calculated and added to the output file.
 
 ## Compare Groups
+
+The datasets compiled for each group are compared with a Student's independent t-test as per the standard statistical function defined at [scipy.stats.ttest_ind](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html) and the results shown in the panel.  An interactive plot showing comparisons of the mean Log10(D), mean MSD, mean mobile/immobile ratios, mean areas.
