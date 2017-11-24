@@ -4,7 +4,7 @@ This is a multi-threaded application designed to automate analysis of CSV data. 
 
 ## Configure
 
-![Config panel](MSDAnalysis/docs/MSDAnalysisGUI_v1.1_Config.PNG)
+![Config panel](docs/MSDAnalysisGUI_v1.1_Config.PNG)
 
 All filenames, column names, groups, threshold and binwidth options can be specifically configured and multiple configurations saved and reloaded.
 
