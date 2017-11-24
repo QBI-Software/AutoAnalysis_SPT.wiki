@@ -17,9 +17,13 @@ _([ ] reference the fields in the configuration panel of the application)_
 
 ## 2. Generate Histograms
 
-For each cell, a relative frequency histogram is generated from the Log10D data.  The relative frequency is calculated as SUM( n/sum(n) )= 1 for comparative purposes (binwidth dependent). The binwidth can be specified in the configuration panel.
+For each cell, a relative frequency histogram is generated from the Log10D data.  The relative frequency is calculated as
 
-A histogram plot is also produced and saved as a PNG image file.  If the "Display Plots" checkbox is checked (default), the histograms will pop up during the processing and must be closed to continue. 
+ SUM( n/sum(n) )= 1 
+
+for comparative purposes (binwidth dependent). The data is binned as "centre" binning, ie -1.6 bin is data from -1.7 to -1.5.  The binwidth can be specified in the configuration panel.
+
+A histogram plot is also produced and saved as a PNG image file.  If the "Display Plots" checkbox is checked (default), the histograms will pop up during the processing and must be closed to continue. These are saved directly as PNG files.
 
 * **Input files**: [Filtered Filename] (eg, Filtered_log10D.csv)
 * **Output files**: [Histogram Filename] (eg, Histogram_log10D.csv)
@@ -27,11 +31,14 @@ A histogram plot is also produced and saved as a PNG image file.  If the "Displa
 ## 3. Histogram Stats
 
 Histogram files are compiled from all cells into a single CSV file ("All Statistics Filename" field in the configuration). Descriptive statistics (mean,std,count,sem,sum) are generated and added to the file. The data is separated by the groups specified in the configuration as "Group 1" and "Group 2" - these labels must appear in the file paths so that the data can be appropriately separated and two corresponding files are generated.  If a prefix has been supplied in the Files Panel, this will be prefixed to the filename.
+
 For example, if data has Prefix=M18eos, group1=stim, group2=nostim, the output files will be:
+
 * M18eosstim_AllHistogram_log10D.csv
 * M18eosnostim_AllHistogram_log10D.csv
 
 ## 4. Compile MSD
 
+MSD data is compiled from all cells into a single CSV file ("Avg MSD Filename" field in the configuration).  Similarly to compile histograms, descriptive statistics are calculated and added to the output file.
 
 ## Compare Groups
