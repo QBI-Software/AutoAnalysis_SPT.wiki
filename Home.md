@@ -23,4 +23,4 @@ A User guide is available here.
 The application was designed as a modular framework to allow for additional processing if required.  The framework is independent of the data being processed and could in fact be used for other data types with associated processing modules.
 
 The image below provides an overview of the design:
-
+![App Design](https://github.com/QBI-Software/MSDAnalysis/blob/master/docs/app_design.png)
