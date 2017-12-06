@@ -1,6 +1,6 @@
 # User Guide
 
-This is a multi-threaded application designed to automate analysis of CSV data.  The following guide is relatively independent of the actual data and processes incorporated in the application.  Further information on the specific processes is available here.
+This is a multi-threaded application designed to automate analysis of CSV data.  The following guide is relatively independent of the actual data and processes incorporated in the application.  Further information on the specific processes is available [here](https://github.com/QBI-Software/MSDAnalysis/wiki/Processes).
 
 ## Welcome
 
