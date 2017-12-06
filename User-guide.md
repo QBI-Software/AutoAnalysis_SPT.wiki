@@ -1,10 +1,14 @@
 # User Guide
 
-This is a multi-threaded application designed to automate analysis of CSV data.  The following guide is relatively independent of the actual data and processes incorporated in the application.  Further information on the processes is available here.
+This is a multi-threaded application designed to automate analysis of CSV data.  The following guide is relatively independent of the actual data and processes incorporated in the application.  Further information on the specific processes is available here.
+
+## Welcome
+
+![Welcome panel](https://github.com/QBI-Software/MSDAnalysis/blob/master/docs/MSDAnalysisGUI_v1.1_Welcome.PNG)
 
 ## Configure
 
-![Config panel](docs/MSDAnalysisGUI_v1.1_Config.PNG)
+![Config panel](https://github.com/QBI-Software/MSDAnalysis/blob/master/docs/MSDAnalysisGUI_v1.1_Config.PNG)
 
 All filenames, column names, groups, threshold and binwidth options can be specifically configured and multiple configurations saved and reloaded.
 
