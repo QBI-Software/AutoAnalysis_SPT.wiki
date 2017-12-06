@@ -16,7 +16,7 @@ It is also available for programmers by cloning the repository directly if modif
 
 ## User Guide
 
-A User guide is available here.
+A User guide is available [here](https://github.com/QBI-Software/MSDAnalysis/wiki/User-guide).
 
 ## Application design
 
