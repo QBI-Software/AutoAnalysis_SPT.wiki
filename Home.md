@@ -1,6 +1,6 @@
-# Welcome to the MSD Automated Analysis application!
+# Welcome to the Automated Analysis for SPT application!
 
-This application has been developed for the Meunier Group to automate routine analysis of MSD data.  Requirements have been provided by Ravi Kasula.
+This application has been developed for the Meunier Group to automate routine analysis of Single Particle Tracking (SPT) data.  Requirements have been provided by Ravi Kasula.
 
 ## Background
 
